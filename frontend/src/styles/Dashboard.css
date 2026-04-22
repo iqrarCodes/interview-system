@@ -1,0 +1,54 @@
+.dashboard-body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  background: #667eea;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card.highlight {
+  border: 3px solid #667eea;
+  transform: scale(1.05);
+}
+
+.card h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.card button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.card button:hover {
+  background: #5a6fd8;
+}

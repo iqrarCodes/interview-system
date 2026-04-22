@@ -1,0 +1,11 @@
+flask
+flask-cors
+mysql-connector-python
+bcrypt
+opencv-python
+mediapipe          # already there
+librosa
+soundfile
+numpy
+groq
+python-dotenv
